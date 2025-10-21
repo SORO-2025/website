@@ -1,0 +1,1156 @@
+/* ************************************************************************* */
+/* Mobil Forside
+/* ************************************************************************* */
+.logo {
+  font-family: "Notable", sans-serif;
+  font-weight: 200;
+  font-size: large;
+  font-style: normal;
+  padding-left: 0em;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 2em;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1em;
+}
+header nav ul {
+  list-style-type: none;
+  display: flex;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+  font-size: x-small;
+}
+nav a {
+  color: #591c1c;
+  text-decoration: none;
+  font-weight: 550;
+  font-family: "Lexend Exa", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+/* ************************************************************************* */
+/* Main
+/* ************************************************************************* */
+.forside1 {
+  display: grid;
+}
+.forside1 img {
+  grid-area: 1 / 1;
+  width: 482px;
+  background-repeat: no-repeat;
+  clip-path: 0 0 100px 0;
+  height: auto;
+  display: block;
+  position: static;
+}
+.forside1 .caption {
+  grid-area: 1/1;
+  place-self: right;
+  font-weight: 700;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1em;
+  font-weight: weight;
+  font-style: normal;
+  padding-top: 1em;
+  padding-left: 1em;
+  padding-right: 30em;
+  color: #f29b9b;
+}
+.forside1 .paragraf {
+  grid-area: 1/1;
+  place-self: right;
+  font-weight: 400;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 0.5em;
+  font-style: normal;
+  padding-top: 8em;
+  padding-left: 2em;
+  padding-right: 90em;
+  color: #a79391;
+  line-height: 1.5em;
+}
+.cta1 {
+  text-align: center;
+  line-height: 1.3em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 10px;
+}
+.cta2 {
+  text-align: center;
+  line-height: 1.3em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 10px;
+}
+.cta3 {
+  text-align: center;
+  line-height: 1.3em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 10px;
+}
+.cta1 img {
+  width: 200px;
+  padding-right: 0.5em;
+}
+.cta2 img {
+  width: 200px;
+  padding-right: 0.5em;
+}
+.cta3 img {
+  width: 200px;
+  padding-right: 0.5em;
+}
+.video-grid h2 {
+  font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-size: large;
+  font-style: normal;
+  place-self: center;
+}
+.velkommentil p {
+  place-self: center;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: x-small;
+  font-style: normal;
+}
+/* ************************************************************************* */
+/* Footer
+/* ************************************************************************* */
+footer {
+  border-top: 2px solid #000;
+  padding-bottom: 2em;
+  padding-top: 2em;
+}
+.logo2 {
+  float: left;
+  padding-bottom: 1em;
+  font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-size: large;
+  padding-left: 1em;
+}
+.footerfav {
+  float: right;
+  width: 1cm;
+  height: 1cm;
+  padding-right: 3em;
+}
+/* ************************************************************************* */
+/* Mobil KERNEN
+/* ************************************************************************* */
+.kernen1 {
+  display: grid;
+  margin-bottom: 5px;
+}
+.kernen1 img {
+  grid-area: 1 / 1;
+  width: 482px;
+  background-repeat: no-repeat;
+  clip-path: 0 0 100px 0;
+  height: 186px;
+  display: block;
+  position: static;
+}
+.kernen1 .caption2 {
+  grid-area: 1/1;
+  place-self: center;
+  font-weight: 700;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1.5em;
+  font-weight: weight;
+  font-style: normal;
+  color: #a4473d;
+}
+
+/* ************************************************************************* */
+/* Main
+/* ************************************************************************* */
+
+.grid-containerK {
+  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+}
+
+.grid-rowK1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-column: 2;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.grid-rowK2_reverse {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.grid-rowK3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-column: 2;
+  flex-direction: row;
+  align-items: stretch;
+}
+.image-boxK2 {
+  order: 1;
+  margin-top: -5px;
+}
+.image-boxK3 {
+  margin-top: -5px;
+  margin-bottom: 8px;
+}
+.image-boxK1 img {
+  width: 242px;
+  height: 189px;
+  object-fit: cover;
+}
+.image-boxK2 img {
+  width: 242px;
+  height: 189px;
+  object-fit: cover;
+}
+.image-boxK3 img {
+  width: 242px;
+  height: 189px;
+  object-fit: cover;
+}
+.text-boxK {
+  flex: 1;
+  position: relative;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.text-boxK h2 {
+  margin: 0 0 5px;
+  font-size: 0.7em;
+  color: #000;
+  font-family: "Lexend Exa", sans-serif;
+}
+
+.text-boxK p {
+  font-size: 0.2em;
+  color: #000;
+  font-family: "Lexend Exa", sans-serif;
+}
+
+.ctaK {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+}
+
+.ctaK img {
+  width: 40px;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.ctaK img:hover {
+  transform: scale(1.05);
+}
+
+/* ************************************************************************* */
+/* Mobil DIY
+/* ************************************************************************* */
+.diy1 {
+  display: grid;
+}
+.diy1 img {
+  grid-area: 1 / 1;
+  width: 482px;
+  background-repeat: no-repeat;
+  clip-path: 0 0 100px 0;
+  height: auto;
+  display: block;
+  position: static;
+  margin-bottom: 1em;
+}
+.diy1 .caption3 {
+  grid-area: 1/1;
+  place-self: center;
+  font-weight: 700;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1.5em;
+  font-weight: weight;
+  font-style: normal;
+  color: #461f1b;
+}
+
+/* ************************************************************************* */
+/* Main
+/* ************************************************************************* */
+.værktøjskassen {
+  /* border-top: 2px solid #000;
+  border-bottom: 2px solid #000; */
+}
+.værktøjskassen img {
+  width: 200px;
+  height: auto;
+  margin-left: 17em;
+}
+.planlægning img {
+  width: 200px;
+  height: auto;
+  margin-left: 17em;
+}
+.værktøjskassen h2 {
+  margin-left: 0.5em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1em;
+}
+.værktøjskassen p {
+  place-self: right;
+  margin-right: 8em;
+  margin-left: 1em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 0.5em;
+}
+.værktøjskassen li {
+  place-self: right;
+  margin-right: 8em;
+  margin-left: 1em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 0.5em;
+}
+.planlægning {
+  border-bottom: 2px solid #000;
+}
+.planlægning h2 {
+  margin-left: 0.5em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1em;
+}
+.planlægning p {
+  place-self: right;
+  margin-right: 8em;
+  margin-left: 1em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 0.5em;
+}
+.taginspiration {
+  place-self: center;
+  font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-size: medium;
+  font-style: normal;
+  color: #5e1d16;
+}
+.taginspiration h2 {
+  margin-top: 0.3em;
+  margin-bottom: 0.5em;
+}
+.brunstol {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  margin-bottom: -1;
+  overflow: hidden;
+}
+.brunstol img {
+  width: 25em;
+  height: 15em;
+  grid-area: 1/1;
+  margin-top: 1em;
+  place-self: center;
+}
+.brunstol .caption4 {
+  grid-area: 1/1;
+  place-self: center;
+  color: #a84f4f;
+  font-weight: 680;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1.1em;
+  font-weight: weight;
+  font-style: normal;
+  padding-bottom: -0.2em;
+}
+.brunstol p {
+  margin-left: 2.6em;
+}
+.sølvstol {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  margin-bottom: -1;
+  overflow: hidden;
+}
+.sølvstol img {
+  width: 25em;
+  height: 15em;
+  grid-area: 1/1;
+  place-self: center;
+}
+.sølvstol .caption5 {
+  grid-area: 1/1;
+  place-self: center;
+  color: #a84f4f;
+  font-weight: 680;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1.1em;
+  font-weight: weight;
+  font-style: normal;
+  padding-bottom: 1.2em;
+}
+.sølvstol p {
+  margin-left: 2.6em;
+}
+.sminkebord {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  margin-bottom: -1;
+  overflow: hidden;
+}
+.sminkebord img {
+  width: 25.5em;
+  height: 15em;
+  grid-area: 1/1;
+  place-self: center;
+}
+.sminkebord .caption6 {
+  grid-area: 1/1;
+  place-self: center;
+  color: #a84f4f;
+  font-weight: 680;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1.1em;
+  font-weight: weight;
+  font-style: normal;
+  padding-bottom: 1.5em;
+}
+.sminkebord p {
+  margin-left: 2.6em;
+}
+.diy-guide1 {
+  font-family: "Lexend Exa", sans-serif;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-bottom: 2em;
+}
+.diy-guide1 dl {
+  font-weight: 700;
+  font-size: 0.9em;
+}
+.diy-guide1 dt {
+  font-weight: 700;
+  font-size: 0.6em;
+}
+.diy-guide1 dd {
+  font-weight: 400;
+  font-size: 0.6em;
+  display: list-item;
+  list-style-type: circle;
+}
+/* ************************************************************************* */
+/* Mobil GLOWUP
+/* ************************************************************************* */
+.glowup1 {
+  display: grid;
+}
+.glowup1 img {
+  grid-area: 1 / 1;
+  width: 482px;
+  background-repeat: no-repeat;
+  clip-path: 0 0 100px 0;
+  height: 200px;
+  display: block;
+  position: static;
+}
+.glowup1 .caption7 {
+  grid-area: 1/1;
+  place-self: center;
+  font-weight: 700;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 1.3em;
+  font-weight: weight;
+  font-style: normal;
+  color: #000;
+}
+
+/* ************************************************************************* */
+/* Main
+/* ************************************************************************* */
+
+.velfortjentglowup {
+  font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-size: small;
+  font-style: normal;
+  color: #000000;
+}
+.velfortjentglowup h2 {
+  font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-size: small;
+  font-style: normal;
+  color: #000000;
+  place-self: center;
+  margin-bottom: 0.7em;
+}
+.velfortjentglowup p {
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 0.5em;
+  place-self: center;
+}
+.grid1-for-efter {
+  display: grid;
+  row-gap: 1em;
+}
+.for-efter1 {
+  display: flex;
+  gap: 7em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 0.5em;
+}
+.grid2-for-efter {
+  display: grid;
+  place-items: center;
+}
+.for-efter2 {
+  display: flex;
+  gap: 7em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 0.5em;
+}
+.grid3-for-efter {
+  display: grid;
+  row-gap: 2em;
+}
+.for-efter3 {
+  display: flex;
+  gap: 7em;
+  font-family: "Lexend Exa", sans-serif;
+  font-size: 0.5em;
+}
+.grid1-for-efter img {
+  width: 10em;
+  height: 9em;
+  object-fit: cover;
+  opacity: 10;
+  filter: grayscale(1) blur(3.5px);
+}
+.grid1-for-efter img:hover {
+  filter: grayscale(0);
+  transition: filter 0.1s;
+  scale: 1.08;
+}
+.grid3-for-efter img {
+  width: 10em;
+  height: 9em;
+  object-fit: cover;
+  opacity: 10;
+  filter: grayscale(1) blur(3.5px);
+}
+.grid3-for-efter img:hover {
+  filter: grayscale(0);
+  transition: filter 0.1s;
+  scale: 1.08;
+}
+
+/* ************************************************************************* */
+/* Desktop forside
+/* ************************************************************************* */
+@media (min-width: 800px) {
+  html {
+    background-color: #ffffff;
+  }
+  body {
+    margin-left: 8em;
+    margin-right: 8em;
+  }
+  /* ************************************************************************* */
+  /* Header
+/* ************************************************************************* */
+  .logo {
+    font-family: "Notable", sans-serif;
+    font-weight: 400;
+    font-size: xx-large;
+    font-style: normal;
+    padding-left: 0;
+    height: 1.5em;
+    margin: 0;
+    padding-right: 9em;
+  }
+  .menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 5em;
+    display: flex;
+    align-items: center;
+  }
+  header nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 6em;
+    margin: 0;
+    padding: 0;
+  }
+  nav a {
+    color: #591c1c;
+    text-decoration: none;
+    font-weight: 550;
+    font-family: "Lexend Exa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    padding-bottom: 7em;
+  }
+  /* ************************************************************************* */
+  /* Main
+/* ************************************************************************* */
+  .forside1 {
+    display: grid;
+  }
+
+  .forside1 img {
+    grid-area: 1 / 1;
+    width: 100%;
+    background-repeat: no-repeat;
+    height: 80%;
+  }
+
+  .forside1 .caption {
+    grid-area: 1/1;
+    place-self: right;
+    font-weight: 680;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 2.7em;
+    font-weight: weight;
+    font-style: normal;
+    padding-top: 0.7em;
+    padding-left: 1em;
+    padding-right: 4em;
+    color: #f29b9b;
+  }
+  .forside1 .paragraf {
+    grid-area: 1/1;
+    place-self: right;
+    font-weight: 400;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1em;
+    font-style: normal;
+    padding-top: 10em;
+    padding-left: 3em;
+    padding-right: 55em;
+    color: #a79391;
+    line-height: 2.3em;
+  }
+
+  .cta1-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-bottom: 2px solid #000;
+    text-align: center;
+    line-height: 2em;
+    font-family: "Lexend Exa", sans-serif;
+  }
+
+  .video-grid h2 {
+    font-family: "Notable", sans-serif;
+    font-weight: 400;
+    font-size: xx-large;
+    font-style: normal;
+    place-self: center;
+  }
+  .velkommentil p {
+    font-family: "Lexend Exa", sans-serif;
+    font-size: medium;
+    font-style: normal;
+  }
+  /* ************************************************************************* */
+  /* Footer
+/* ************************************************************************* */
+  footer {
+    border-top: 2px solid #000;
+    padding-bottom: 2em;
+    padding-top: 2em;
+  }
+  .logo2 {
+    float: left;
+    padding-bottom: 1em;
+    font-family: "Notable", sans-serif;
+    font-weight: 400;
+    font-size: xx-large;
+    padding-left: 1em;
+  }
+  .footerfav {
+    float: right;
+    width: 2cm;
+    height: 2cm;
+    padding-right: 3em;
+  }
+  /* ************************************************************************* */
+  /* Kernen side 2 Desktop
+/* ************************************************************************* */
+  .logo {
+    font-family: "Notable", sans-serif;
+    font-weight: 400;
+    font-size: xx-large;
+    font-style: normal;
+    padding-left: 2em;
+    align-items: flex-start;
+  }
+  header nav ul {
+    list-style-type: none;
+    margin-right: 3em;
+    display: flex;
+    gap: 6em;
+    justify-content: right;
+  }
+  nav a {
+    color: #591c1c;
+    text-decoration: none;
+    font-weight: 550;
+    font-size: large;
+    font-family: "Lexend Exa", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    padding-bottom: 7em;
+  }
+
+  /* ************************************************************************* */
+  /* Header
+/* ************************************************************************* */
+  .kernen1 {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    margin-bottom: -1;
+    overflow: hidden;
+  }
+  .kernen1 img {
+    grid-area: 1/1;
+    width: 100%;
+    height: 30em;
+    background-repeat: no-repeat;
+    padding-bottom: 1em;
+  }
+  .kernen1 .caption2 {
+    grid-area: 1/1;
+    place-self: center;
+    color: #a4473d;
+    font-weight: 680;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 3.5em;
+    font-weight: weight;
+    font-style: normal;
+    padding-bottom: 1em;
+  }
+  /* ************************************************************************* */
+  /* Main
+/* ************************************************************************* */
+  .grid-containerK {
+    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding: 0;
+    margin: 0;
+  }
+
+  .grid-rowK1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column: 2;
+    flex-direction: row;
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .grid-rowK2_reverse {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .grid-rowK3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column: 2;
+    flex-direction: row;
+    gap: 20px;
+    align-items: stretch;
+  }
+  .image-boxK2 {
+    order: 1;
+    margin-top: -20px;
+  }
+  .image-boxK3 {
+    margin-top: -20px;
+    margin-bottom: 8px;
+  }
+  .image-boxK1 img {
+    width: 607px;
+    height: 565px;
+    object-fit: cover;
+  }
+  .image-boxK2 img {
+    width: 607px;
+    height: 565px;
+    object-fit: cover;
+  }
+  .image-boxK3 img {
+    width: 607px;
+    height: 565px;
+    object-fit: cover;
+  }
+  .text-boxK {
+    flex: 1;
+    position: relative;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .text-boxK h2 {
+    margin: 0 0 10px;
+    font-size: 1.4em;
+    color: #000;
+    font-family: "Lexend Exa", sans-serif;
+  }
+
+  .text-boxK p {
+    padding-top: 1em;
+    line-height: 2em;
+    font-size: 0.8em;
+    color: #000;
+    margin: 0 0 60px; /* plads til CTA-knappen */
+    font-family: "Lexend Exa", sans-serif;
+  }
+
+  .ctaK {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .ctaK img {
+    width: 120px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+
+  .ctaK img:hover {
+    transform: scale(1.05);
+  }
+  /* ************************************************************************* */
+  /* DIY side 3 Desktop
+/* ************************************************************************* */
+
+  /* ************************************************************************* */
+  /* Header
+/* ************************************************************************* */
+  .diy1 {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    margin-bottom: -1;
+    overflow: hidden;
+  }
+  .diy1 img {
+    grid-area: 1/1;
+    width: 100%;
+    height: 30em;
+    background-repeat: no-repeat;
+    padding-bottom: 1em;
+  }
+  .diy1 .caption3 {
+    grid-area: 1/1;
+    place-self: center;
+    color: #461f1b;
+    font-weight: 680;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 3.5em;
+    font-weight: weight;
+    font-style: normal;
+    padding-bottom: 1em;
+  }
+  /* ************************************************************************* */
+  /* Main
+/* ************************************************************************* */
+  .værktøjskassen {
+    border-right: 2px solid #000;
+  }
+  .værktøjskassen ul li {
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 0.8em;
+    gap: 1;
+  }
+  .værktøjskassen img {
+    width: 300px;
+    height: auto;
+    margin-left: 19em;
+  }
+  .planlægning {
+    border-bottom: 2px #000;
+  }
+  .planlægning img {
+    width: 300px;
+    height: auto;
+    margin-left: 21em;
+  }
+  .værktøjskassen h2 {
+    margin-left: 0.5em;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.3em;
+  }
+  .værktøjskassen p {
+    place-self: right;
+    margin-right: 8em;
+    margin-left: 1em;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 0.8em;
+  }
+  .planlægning h2 {
+    margin-left: 0.5em;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.3em;
+  }
+  .planlægning p {
+    place-self: right;
+    margin-right: 8em;
+    margin-left: 1em;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 0.8em;
+  }
+  .planlægningbold {
+    font-weight: bold;
+  }
+  .taginspiration {
+    place-self: center;
+    font-family: "Notable", sans-serif;
+    font-weight: 400;
+    font-size: x-large;
+    font-style: normal;
+    color: #5e1d16;
+  }
+  .taginspiration h2 {
+    margin-top: 0.3em;
+    margin-bottom: 0.5em;
+  }
+  .brunstol {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  .brunstol img {
+    width: 25em;
+    height: 15em;
+    grid-area: 1/1;
+  }
+  .brunstol .caption4 {
+    grid-area: 1/1;
+    place-self: center;
+    color: #ffffff;
+    font-weight: 680;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.1em;
+    font-weight: weight;
+    font-style: normal;
+    padding-bottom: 1.8em;
+  }
+  .sølvstol {
+    margin-top: 10px;
+    padding: 0;
+    margin-bottom: -1;
+    overflow: hidden;
+  }
+  .sølvstol img {
+    width: 25em;
+    height: 15em;
+    grid-area: 1/1;
+  }
+  .sølvstol .caption5 {
+    grid-area: 1/1;
+    place-self: center;
+    color: #fcfcfc;
+    font-weight: 680;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.1em;
+    font-weight: weight;
+    font-style: normal;
+    padding-bottom: 1.8em;
+  }
+  .sminkebord {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  .sminkebord img {
+    width: 25.5em;
+    height: 15em;
+    grid-area: 1/1;
+  }
+  .sminkebord .caption6 {
+    grid-area: 1/1;
+    place-self: center;
+    color: #ffffff;
+    font-weight: 680;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.1em;
+    font-weight: weight;
+    font-style: normal;
+    padding-bottom: 1.8em;
+  }
+  .diy-guide1 {
+    font-family: "Lexend Exa", sans-serif;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .diy-guide1 dl {
+    font-weight: 700;
+    font-size: 1em;
+  }
+  .diy-guide1 dt {
+    font-weight: 700;
+    font-size: 0.8em;
+  }
+  .diy-guide1 dd {
+    font-weight: 400;
+    font-size: 0.7em;
+    display: list-item;
+    list-style-type: circle;
+  }
+  /* ************************************************************************* */
+  /* Footer
+/* ************************************************************************* */
+  .logo2 {
+    float: left;
+    padding-bottom: 1em;
+    font-family: "Notable", sans-serif;
+    font-weight: 400;
+    font-size: xx-large;
+    padding-left: 1em;
+  }
+
+  /* ************************************************************************* */
+  /* Glowup side 4 Desktop
+/* ************************************************************************* */
+
+  /* ************************************************************************* */
+  /* Header
+/* ************************************************************************* */
+  .glowup1 {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    margin-bottom: -1;
+    overflow: hidden;
+    border-bottom: 2px solid #000;
+    padding-bottom: 1em;
+  }
+  .glowup1 img {
+    grid-area: 1/1;
+    width: 100%;
+    height: 30em;
+    background-repeat: no-repeat;
+    padding-bottom: 0.7em;
+  }
+  .glowup1 .caption7 {
+    grid-area: 1/1;
+    place-self: center;
+    color: #000000;
+    font-weight: 680;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 3.5em;
+    font-weight: weight;
+    font-style: normal;
+    padding-bottom: 1em;
+  }
+
+  /* ************************************************************************* */
+  /* Main
+/* ************************************************************************* */
+  .velfortjentglowup {
+    place-self: center;
+    font-family: "Notable", sans-serif;
+    font-weight: 400;
+    font-size: large;
+    font-style: normal;
+    color: #000000;
+  }
+  .velfortjentglowup h2 {
+    margin-top: 0.3em;
+    margin-bottom: 0.5em;
+    place-self: center;
+    font-family: "Notable", sans-serif;
+    font-weight: 400;
+    font-size: x-large;
+    font-style: normal;
+    color: #000000;
+    place-self: center;
+    margin-bottom: 0.7em;
+  }
+  .velfortjentglowup p {
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 0.6em;
+    place-self: center;
+  }
+  .grid1-for-efter {
+    display: grid;
+    row-gap: 2em;
+  }
+  .for-efter1 {
+    display: flex;
+    gap: 6em;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.2em;
+  }
+  .grid2-for-efter {
+    display: grid;
+    place-items: center;
+  }
+  .for-efter2 {
+    display: flex;
+    gap: 6em;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.2em;
+  }
+  .grid3-for-efter {
+    display: grid;
+    row-gap: 2em;
+  }
+  .for-efter3 {
+    display: flex;
+    gap: 6em;
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.2em;
+  }
+  .grid1-for-efter img {
+    width: 29em;
+    height: 25em;
+    object-fit: cover;
+    opacity: 10;
+    filter: grayscale(1) blur(3.5px);
+  }
+  .grid1-for-efter img:hover {
+    filter: grayscale(0);
+    transition: filter 0.1s;
+    scale: 1.08;
+  }
+  .grid3-for-efter img {
+    width: 29em;
+    height: 25em;
+    object-fit: cover;
+    opacity: 10;
+    filter: grayscale(1) blur(3.5px);
+  }
+  .grid3-for-efter img:hover {
+    filter: grayscale(0);
+    transition: filter 0.1s;
+    scale: 1.08;
+  }
+  /* ************************************************************************* */
+  /* Footer
+/* ************************************************************************* */
+}

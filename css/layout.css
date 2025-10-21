@@ -1,0 +1,113 @@
+/* ************************************************************************* */
+/* Mobil Forside
+/* ************************************************************************* */
+.cta1-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding-top: 4em;
+  padding-bottom: 3em;
+  display: flex;
+  gap: 3em;
+  padding-left: 2em;
+  padding-right: 5em;
+  border-bottom: 2px solid #000;
+  justify-content: space-between;
+  border-image-width: 10px;
+}
+.cta1 img {
+  width: 96px;
+  height: 43px;
+}
+.cta2 img {
+  width: 96px;
+  height: 40px;
+}
+.cta3 img {
+  width: 95px;
+  height: 38px;
+}
+.video-grid {
+  display: grid;
+  padding-top: 1em;
+  padding-bottom: 3em;
+}
+/* ************************************************************************* */
+/* Mobil DIY
+/* ************************************************************************* */
+.grid-diyguide {
+  border-top: 2px solid #000;
+}
+
+/* ************************************************************************* */
+/* Mobil GLOWUP
+/* ************************************************************************* */
+
+.grid-for-efter {
+  grid-template-columns: 1fr 1fr 1fr;
+  display: grid;
+  border-top: 2px solid #000;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+/* ************************************************************************* */
+/* Desktop Forside
+/* ************************************************************************* */
+@media (min-width: 800px) {
+  menu {
+    align-items: first baseline;
+  }
+
+  .cta1-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-top: 0.5em;
+    padding-bottom: 5em;
+    gap: 20em;
+    border-bottom: 2px solid #000;
+  }
+  .cta1-grid img {
+    width: 100%;
+    height: 7.5em;
+  }
+  .video-grid {
+    display: grid;
+    padding-top: 1em;
+    padding-bottom: 3em;
+  }
+  .footer-grid .logo2 .footerfav {
+    grid-template-columns: 1fr 1fr;
+    display: grid;
+  }
+  /* ************************************************************************* */
+  /* Kernen side 2
+/* ************************************************************************* */
+
+  /* ************************************************************************* */
+  /* DIY side 3
+/* ************************************************************************* */
+  .grid1-diy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 2px solid #000;
+    border-bottom: 2px solid #000;
+  }
+  .grid-diyguide {
+    grid-template-columns: 1fr 1fr 1fr;
+    display: grid;
+    border-top: 2px solid #000;
+    padding-top: 1em;
+    margin-bottom: 3em;
+    column-gap: 1em;
+  }
+
+  /* ************************************************************************* */
+  /* GLOWUP side 4
+/* ************************************************************************* */
+  .grid-for-efter {
+    grid-template-columns: 1fr 1fr 1fr;
+    display: grid;
+    border-top: 2px solid #000;
+    padding-top: 2em;
+    padding-bottom: 2em;
+  }
+}
